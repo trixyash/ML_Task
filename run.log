@@ -1,0 +1,19 @@
+2026-06-08 23:42:37,215 - INFO - [RunID: af348a24-7f1f-49a9-9210-01c1e4ccba4f] - Batch job started.
+2026-06-08 23:42:37,216 - INFO - [RunID: af348a24-7f1f-49a9-9210-01c1e4ccba4f] - Loading config from: config.yaml
+2026-06-08 23:42:37,217 - INFO - [RunID: af348a24-7f1f-49a9-9210-01c1e4ccba4f] - Config loaded and validated successfully (Hash: 9dae3746e0700ac59336219bd8bf76150f419e1ddaddcab93eefa5404ab28c49): seed=42, window=5, version=v1
+2026-06-08 23:42:37,219 - INFO - [RunID: af348a24-7f1f-49a9-9210-01c1e4ccba4f] - Random seeds set to: 42
+2026-06-08 23:42:37,220 - INFO - [RunID: af348a24-7f1f-49a9-9210-01c1e4ccba4f] - Loading dataset from: data.csv
+2026-06-08 23:42:37,268 - INFO - [RunID: af348a24-7f1f-49a9-9210-01c1e4ccba4f] - Dataset loaded successfully. Rows loaded: 10000, Rows skipped: 0, Rows processed: 10000
+2026-06-08 23:42:37,268 - INFO - [RunID: af348a24-7f1f-49a9-9210-01c1e4ccba4f] - Computing rolling mean and signals...
+2026-06-08 23:42:37,284 - INFO - [RunID: af348a24-7f1f-49a9-9210-01c1e4ccba4f] - Job completed successfully.
+2026-06-08 23:42:37,284 - INFO - [RunID: af348a24-7f1f-49a9-9210-01c1e4ccba4f] - Metrics Summary:
+2026-06-08 23:42:37,284 - INFO - [RunID: af348a24-7f1f-49a9-9210-01c1e4ccba4f] -   Rows Processed: 10000
+2026-06-08 23:42:37,284 - INFO - [RunID: af348a24-7f1f-49a9-9210-01c1e4ccba4f] -   Rows Skipped: 0
+2026-06-08 23:42:37,284 - INFO - [RunID: af348a24-7f1f-49a9-9210-01c1e4ccba4f] -   Signal Rate: 0.4990
+2026-06-08 23:42:37,284 - INFO - [RunID: af348a24-7f1f-49a9-9210-01c1e4ccba4f] -   Signal Transitions: 2779
+2026-06-08 23:42:37,284 - INFO - [RunID: af348a24-7f1f-49a9-9210-01c1e4ccba4f] -   Window Coverage: 0.9996
+2026-06-08 23:42:37,284 - INFO - [RunID: af348a24-7f1f-49a9-9210-01c1e4ccba4f] -   Close Mean: 46028.6774
+2026-06-08 23:42:37,284 - INFO - [RunID: af348a24-7f1f-49a9-9210-01c1e4ccba4f] -   Close Std: 2410.6917
+2026-06-08 23:42:37,284 - INFO - [RunID: af348a24-7f1f-49a9-9210-01c1e4ccba4f] -   Latency: 72 ms
+2026-06-08 23:42:37,284 - INFO - [RunID: af348a24-7f1f-49a9-9210-01c1e4ccba4f] -   Config Hash: 9dae3746e0700ac59336219bd8bf76150f419e1ddaddcab93eefa5404ab28c49
+2026-06-08 23:42:37,285 - INFO - [RunID: af348a24-7f1f-49a9-9210-01c1e4ccba4f] - Job ended with status: success

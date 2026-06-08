@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "status": "success",
+  "run_id": "af348a24-7f1f-49a9-9210-01c1e4ccba4f",
+  "rows_processed": 10000,
+  "rows_skipped": 0,
+  "metric": "signal_rate",
+  "value": 0.499,
+  "signal_transitions": 2779,
+  "window_coverage": 0.9996,
+  "close_mean": 46028.6774,
+  "close_std": 2410.6917,
+  "latency_ms": 72,
+  "seed": 42,
+  "config_hash": "9dae3746e0700ac59336219bd8bf76150f419e1ddaddcab93eefa5404ab28c49"
+}

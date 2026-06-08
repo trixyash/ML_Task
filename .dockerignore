@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.git/
+.gitignore
+metrics.json
+run.log
+error_metrics.json
+task.md
+walkthrough.md
+implementation_plan.md
